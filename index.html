@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Jha • Web Developer</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-block">
+        <span class="logo-mark">AJ</span>
+      </div>
+      <div>
+        <h1 class="brand-name">Aditya Jha</h1>
+        <p class="brand-role">Frontend Web Developer</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark and light theme">
+      <span id="toggle-icon">🌙</span>
+      <span id="toggle-text">Dark</span>
+    </button>
+  </header>
+
+  <main class="page">
+
+    <!-- HERO / ABOUT SHORT -->
+    <section id="about" class="section hero">
+      <div>
+        <p class="hero-eyebrow">PORTFOLIO • 2026</p>
+        <h2 class="hero-title">Developer focused on clear, reliable frontend code.</h2>
+        <p class="hero-sub">
+          Building responsive UIs, small web apps, and clean components using HTML, CSS, and JavaScript.
+          Comfortable taking a feature from idea to deployed UI.
+        </p>
+      </div>
+
+      <div class="hero-side">
+        <ul class="hero-list">
+          <li><span class="dot"></span> Location: India • Open for remote roles</li>
+          <li><span class="dot"></span> Tech: JavaScript, React basics, REST APIs</li>
+          <li><span class="dot"></span> Focus: Frontend & UI implementation</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <article class="skills-block">
+          <h3>Core Web</h3>
+          <p>Semantic HTML, modern CSS (Flexbox, Grid), responsive layouts, form handling.</p>
+        </article>
+        <article class="skills-block">
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, state handling, fetch APIs, basic patterns, clean and readable code.</p>
+        </article>
+        <article class="skills-block">
+          <h3>Workflow</h3>
+          <p>Git & GitHub, VS Code, browser DevTools, basic API testing with Postman.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Selected Projects</h2>
+      <p class="section-sub">
+        Focused on small, complete projects that show real-world UI and problem-solving.
+      </p>
+
+      <div class="project-list">
+
+        <article class="project-card">
+          <div class="project-header">
+            <h3>Expense Tracker</h3>
+            <span class="project-tag">HTML • CSS • JavaScript</span>
+          </div>
+          <p class="project-summary">
+            A simple expenses dashboard to add, delete, and summarize daily spending with categories and local storage.
+          </p>
+          <ul class="project-points">
+            <li>Used array-based state + DOM updates for a smooth, no-refresh experience.</li>
+            <li>Implemented basic validation and stored data in localStorage so it persists after reloads.</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <h3>Travel Landing Page</h3>
+            <span class="project-tag">Responsive UI • Filters</span>
+          </div>
+          <p class="project-summary">
+            Modern travel agency page with destination cards, search field, and region/budget filters.
+          </p>
+          <ul class="project-points">
+            <li>Built card filtering using plain JavaScript (no frameworks) for clarity.</li>
+            <li>Designed mobile-first layout with flexible grid that adapts to different screen sizes.</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <h3>Courses Dashboard UI</h3>
+            <span class="project-tag">UI • State & localStorage</span>
+          </div>
+          <p class="project-summary">
+            Course cards with a checklist-based progress system and overall completion percentage.
+          </p>
+          <ul class="project-points">
+            <li>Calculated progress from checked syllabus items and synced it to localStorage.</li>
+            <li>Separated data, DOM rendering, and event handlers to keep the code easy to extend.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-sub">
+        If you’re hiring for a frontend / web developer role, feel free to reach out.
+      </p>
+
+      <div class="contact-layout">
+        <div class="contact-info">
+          <p>Email: <span class="highlight">youremail@example.com</span></p>
+          <p>GitHub: <span class="highlight">github.com/your-username</span></p>
+          <p>LinkedIn: <span class="highlight">linkedin.com/in/your-profile</span></p>
+        </div>
+
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" rows="3" placeholder="Short note about opportunity..."></textarea>
+          </div>
+          <button class="btn-primary" type="submit">Send (UI only)</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
